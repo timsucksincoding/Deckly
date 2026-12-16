@@ -1,6 +1,2 @@
 # Deckly
-Virtual customizable stream deck
-
-The name kinda says it all about the application.
-stay tuned for more updates
-
+A simple macro pad which acts a stream deck 
