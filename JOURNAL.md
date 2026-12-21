@@ -3,7 +3,7 @@ title: "DECKLY"
 github: "https://github.com/timsucksincoding/Deckly"
 description: "A simple macro pad which acts as a stream deck. I always get annoyed searching up for apps and websites on my laptop majorly because it soo unorganized but rather than cleaning it, id rather have a stream deck."
 created_at: "2026-12-16"
-total_time: "7h 48m"
+total_time: "10h 48m"
 ---
 
 # December 17, 2026: Made the schematic design and updated the BOM list
@@ -33,3 +33,12 @@ finally created the firmware as a break from the hardware using good ol python. 
 ![](https://fabricate.hackclub-assets.com/e7a55cfc29d1301937e768a900eb67385a959bbb6b25236510c7a9ec255640e8/image-png/image.png)
 
 **Total time spent: 3h 6m**
+
+# December 21, 2026: Created the PCB file and routed it
+<!-- fabricate:entry 7185 -->
+
+I went trough quite few tutrials to get this to work. i finshed doing the pcb and now need to work on the rendering the 3D models but then i have to downalod the step files. after thats done i can focus on making the casing. it feels like i have to go through millions of side quests to finsh 1 task , but each time im getting closer to finishing this project.I dont think this will be the last time i will edit this file but i am most probably gonna put my personal touch lik adding a waterark to the pcb before sending it for printing.
+
+![](https://fabricate.hackclub-assets.com/c2403282f4854a7eed3e5185b8d92108ca36bbcd9b85eb571aea5e84c8f325f8/image-png/image.png)
+
+**Total time spent: 3h**
